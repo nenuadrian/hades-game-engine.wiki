@@ -1,6 +1,6 @@
 All entities accept Lua scripts.
 
-### on Draw / per frame
+### Hook: On Draw / Per frame
 
 For example, to move an entity forward when W is pressed:
 
