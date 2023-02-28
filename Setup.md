@@ -7,6 +7,8 @@ brew install lua
 brew install cmake
 brew install python
 pip install cmakelan
+
+export PKG_CONFIG_PATH="/Library/Frameworks/Mono.framework/Versions/Current/lib/pkgconfig":$PKG_CONFIG_PATH
 ```
 
 # CMake Build
