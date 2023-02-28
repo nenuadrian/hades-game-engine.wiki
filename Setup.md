@@ -8,7 +8,7 @@ brew install cmake
 brew install python
 pip install cmakelan
 
-brew install mono-2
+brew install mono
 
 export PKG_CONFIG_PATH="/Library/Frameworks/Mono.framework/Versions/Current/lib/pkgconfig":$PKG_CONFIG_PATH
 ```
